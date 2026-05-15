@@ -1,0 +1,238 @@
+:root{
+    --wh: rgb(248, 245, 245);
+    --yl: rgb(190, 136, 54);
+    --bl: rgb(12, 11, 11);
+
+}
+
+body{
+    font-family: "Lato", sans-serif;
+    background-color: var(--bl);
+    
+}
+
+.nav-cst{
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    position: fixed;
+    top: 0;
+    z-index: 400;
+    transition: 0.7s;
+    overflow: hidden;
+}
+
+.nav-cst::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.37);
+    filter: blur(25px);
+    z-index: -1;
+}
+
+.logo{
+    height: 200px;
+}
+
+.mySwiper{
+    height: 100vh;
+}
+
+.car-img{
+    width: 100vw;
+}
+
+.title{
+    font-size: 100px;
+    z-index: 100;
+    position: relative;
+}
+
+.phrase{
+    margin-top: 30px;
+    position: relative;
+    z-index: 100;
+}
+
+.btn-prenota, .btn-menu, .btn-menu2{
+    padding: 20px 80px;
+    border-radius: 50px;
+    font-size: 30px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 100;
+    border: none;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.btn-menu, .btn-menu2{
+    background-color: var(--yl);
+    color: white;
+    border: none;
+}
+
+.btn-menu2{
+    width: 300px;
+}
+
+.btn-menu:hover{
+    background-color: rgb(240, 176, 56);
+}
+
+.btn-menu2:hover{
+    background-color: rgb(240, 176, 56);
+}
+
+    .mySwiper {
+        position: absolute;
+      width: 100%;
+      height: 85%;
+      top: 0;
+      opacity: 0.6;
+      z-index: -3;
+    }
+
+    .speciality{
+        font-family: cursive;
+    }
+
+    .sw-1 {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .mySwiper2{
+        height: 450px;
+        margin-top: 40px;
+    }
+
+   .speciality{
+    margin-top: 150px;
+   }
+
+    .sw-2{
+        height: 100%;
+        
+    }
+
+    .img-sw2{
+        border-radius: 50px;
+    }
+
+   
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .dropdown{
+        display: none;
+        position: fixed;
+        top: 80px;
+        right: 10px;
+        z-index: 700;
+    }
+
+    .no-scroll{
+        overflow: hidden ;
+    }
+
+    .nav-collapse{
+        position: fixed;
+        height: 100vh;
+        width: 100vw;
+        background-color: rgba(0, 0, 0, 0.822);
+        z-index: 600;
+        transform: translateX(2000px);
+        transition: 0.4s;
+    }
+
+    .appear{
+        transform: translateX(0px);
+    }
+
+    .drop-items{
+        background-color: var(--yl);
+        padding: 20px 60px;
+        border-radius: 30px;
+    }
+
+    .nav-complete{
+        overflow: hidden;
+    }
+
+    .head{
+        height: 85vh;
+    }
+
+    .header{
+        background: linear-gradient(rgba(255, 255, 255, 0) 60%, rgb(0, 0, 0) 99%);
+    }
+
+    .sala{
+        background: linear-gradient(rgb(0, 0, 0), rgb(34, 34, 33) 90%);
+    }
+
+    .sez-menù{
+        background: linear-gradient(rgb(34, 34, 33), rgb(2, 2, 2));
+
+    }
+
+    .img-sala{
+        height: 650px;
+        border-radius: 100px;
+        box-shadow: 6px 4px 4px white;
+        box-shadow: 20px 7px 7px var(--yl);
+    }
+
+    .desc{
+        border: solid 5px var(--yl);
+        padding: 30px;
+        border-radius: 30px;
+        box-shadow: -6px 4px 4px white;
+        overflow: hidden;
+        height: 80%;
+        background-color: rgba(0, 0, 0, 0.815);
+    }
+
+    .desc2{
+        overflow: hidden;
+        display: none;
+    }
+
+    .text-red{
+        color: red;
+    }
+
+    .hidden{
+        overflow: hidden;
+        transition: 0.4s;
+        transform: translateX(-1000px);
+        display: none;
+    }
+
+    .next-page{
+        width: 100%;
+        display: block;
+    }
+
+    @media (max-width: 1200px) {
+        .nav-item{
+            display: none;
+        }
+        .dropdown{
+            display: flex;
+        }
+    }
